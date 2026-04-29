@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelu - Makanan Sehat</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #e2f0d9;
+        }
+        .font-serif-custom {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Efek blur transparan untuk navbar */
+        .nav-blur {
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            background-color: rgba(226, 240, 217, 0.8);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <nav class="fixed top-0 left-0 right-0 z-50 nav-blur border-b border-white/20">
+        <div class="flex justify-between items-center px-6 md:px-10 py-5 max-w-7xl mx-auto w-full">
+            
+            <div class="group cursor-pointer flex items-center gap-2">
+                <div class="text-3xl font-bold tracking-tight text-[#2d4a22] group-hover:scale-105 transition-transform">
+                    Jelu<span class="text-red-500 italic">.</span>
+                </div>
+                <div class="w-8 h-8 bg-red-400 rounded-full flex items-center justify-center text-[12px] text-white shadow-sm group-hover:rotate-12 transition-all">
+                    🥗
+                </div>
+            </div>
+
+            <div class="hidden md:flex gap-10 text-[#2d4a22] font-semibold">
+                <a href="#" class="relative group">
+                    Beranda
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5a7d4a] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#" class="relative group">
+                    Menu
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5a7d4a] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#" class="relative group">
+                    Tentang
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5a7d4a] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+                <a href="#" class="relative group">
+                    Kontak
+                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#5a7d4a] transition-all duration-300 group-hover:w-full"></span>
+                </a>
+            </div>
+
+            <button class="bg-[#2d4a22] text-white px-7 py-2.5 rounded-full font-medium shadow-lg hover:shadow-[#2d4a22]/30 hover:-translate-y-0.5 transition-all active:scale-95">
+                Masuk
+            </button>
+        </div>
+    </nav>
+
+    <main class="flex-grow flex flex-col md:flex-row items-center justify-between px-6 md:px-10 max-w-7xl mx-auto w-full pt-32 pb-10 relative overflow-hidden">
+        
+        <div class="absolute top-40 left-1/4 w-4 h-4 bg-green-600 rounded-full opacity-20 blur-sm"></div>
+        <div class="absolute bottom-40 left-10 w-6 h-6 bg-green-800 rounded-full opacity-10"></div>
+
+        <div class="md:w-1/2 z-10">
+            <h1 class="text-6xl md:text-7xl font-serif-custom text-[#2d4a22] leading-tight mb-6">
+                Healthy Bite, <br> Happy Life
+            </h1>
+            <p class="text-[#4a673d] text-lg max-w-md mb-8 leading-relaxed">
+                Hidangan sehat yang diracik khusus dengan bahan organik terbaik untuk menjaga kebugaran tubuh Anda setiap hari.
+            </p>
+            <button class="bg-[#5a7d4a] text-white px-8 py-4 rounded-full font-semibold flex items-center gap-3 hover:scale-105 transition-transform shadow-xl shadow-green-900/10">
+                Pesan Sekarang
+                <span class="bg-white/20 rounded-full p-1">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </span>
+            </button>
+        </div>
+
+        <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center relative">
+            <div class="relative w-[320px] h-[320px] md:w-[500px] md:h-[500px]">
+                <div class="absolute inset-0 bg-white/20 rounded-full blur-2xl animate-pulse"></div>
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&q=80&w=1000" 
+                     alt="Healthy Salad Bowl" 
+                     class="rounded-full object-cover w-full h-full shadow-2xl border-[15px] border-white/30 relative z-10">
+                
+                <div class="absolute -top-5 right-12 w-12 h-12 bg-red-500 rounded-full shadow-xl blur-[0.5px] z-20 flex items-center justify-center text-xl">
+                    🍅
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="px-6 md:px-10 pb-10 max-w-7xl mx-auto w-full">
+        <div class="bg-white/40 backdrop-blur-md rounded-[40px] p-6 flex flex-col md:flex-row justify-between items-center shadow-sm border border-white/60">
+            <div class="flex items-center gap-4 mb-4 md:mb-0">
+                <div class="p-3 bg-white rounded-2xl shadow-sm text-xl">
+                    🥗
+                </div>
+                <div>
+                    <h4 class="font-bold text-[#2d4a22]">Resep Terbaik</h4>
+                    <p class="text-sm text-green-800/60">Bahan 100% Organik</p>
+                </div>
+            </div>
+
+            <div class="hidden md:block h-12 w-px bg-gray-300 mx-4"></div>
+
+            <div class="flex items-center gap-4 mb-4 md:mb-0">
+                <div class="p-3 bg-white rounded-2xl shadow-sm text-xl">
+                    🥑
+                </div>
+                <div>
+                    <h4 class="font-bold text-[#2d4a22]">Nutrisi Tinggi</h4>
+                    <p class="text-sm text-green-800/60">Kaya akan Vitamin</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 bg-[#2d4a22] text-white pl-6 pr-2 py-2 rounded-full cursor-pointer hover:bg-[#1a2e15] transition shadow-md group">
+                <span class="font-medium">MULAI HIDUP SEHAT</span>
+                <div class="bg-white text-[#2d4a22] rounded-full p-2 group-hover:rotate-45 transition-transform">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </div>
+<section id="tentang" class="py-20 px-6 md:px-10 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12">
+    <div class="md:w-1/2 relative">
+        <div class="absolute -top-6 -left-6 w-24 h-24 bg-red-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-blob"></div>
+        <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=800" alt="Dapur Jelu" class="rounded-[2rem] shadow-2xl relative z-10">
+    </div>
+    <div class="md:w-1/2">
+        <span class="text-[#5a7d4a] font-bold tracking-widest text-sm uppercase">Filosofi Kami</span>
+        <h2 class="text-4xl md:text-5xl font-serif-custom text-[#2d4a22] mt-2 mb-6 italic">Lebih dari Sekedar Makan Sehat</h2>
+        <p class="text-gray-600 leading-relaxed mb-6">
+            Di <strong>Jelu</strong>, kami percaya bahwa kesehatan dimulai dari piring Anda. Kami bekerja sama dengan petani lokal untuk memastikan setiap helai sayuran yang sampai ke meja Anda adalah kualitas terbaik, tanpa pestisida, dan penuh nutrisi.
+        </p>
+        <div class="grid grid-cols-2 gap-6">
+            <div class="border-l-4 border-red-400 pl-4">
+                <h3 class="font-bold text-[#2d4a22]">100% Organik</h3>
+                <p class="text-sm text-gray-500">Tanpa bahan pengawet</p>
+            </div>
+            <div class="border-l-4 border-[#5a7d4a] pl-4">
+                <h3 class="font-bold text-[#2d4a22]">Segar Harian</h3>
+                <p class="text-sm text-gray-500">Dimasak setiap pagi</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="menu" class="py-20 bg-[#f0f7e9]/50">
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-serif-custom text-[#2d4a22]">Menu Pilihan Hari Ini</h2>
+            <div class="w-20 h-1 bg-red-400 mx-auto mt-4 rounded-full"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="group bg-white rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <span class="absolute top-4 right-4 bg-white/90 backdrop-blur px-4 py-1 rounded-full text-[#2d4a22] font-bold">Rp 45k</span>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-xl font-bold text-[#2d4a22] mb-2">Summer Avocado Bowl</h3>
+                    <p class="text-gray-500 text-sm mb-6">Alpukat mentega, tomat ceri, quinoa, dan saus lemon madu.</p>
+                    <button class="w-full py-3 rounded-xl border-2 border-[#5a7d4a] text-[#5a7d4a] font-bold group-hover:bg-[#5a7d4a] group-hover:text-white transition">Tambah ke Keranjang</button>
+                </div>
+            </div>
+            <div class="group bg-[#2d4a22] rounded-[2rem] overflow-hidden shadow-2xl transform md:-translate-y-4">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <span class="absolute top-4 right-4 bg-red-500 px-4 py-1 rounded-full text-white font-bold tracking-tighter">BEST SELLER</span>
+                </div>
+                <div class="p-8 text-white">
+                    <h3 class="text-xl font-bold mb-2">Roasted Salmon Salad</h3>
+                    <p class="text-white/70 text-sm mb-6">Salmon panggang, kale organik, biji bunga matahari, dan wijen.</p>
+                    <button class="w-full py-3 rounded-xl bg-white text-[#2d4a22] font-bold hover:bg-red-400 hover:text-white transition">Pesan Sekarang</button>
+                </div>
+            </div>
+            <div class="group bg-white rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-500">
+                <div class="h-64 overflow-hidden relative">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&q=80&w=600" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <span class="absolute top-4 right-4 bg-white/90 backdrop-blur px-4 py-1 rounded-full text-[#2d4a22] font-bold">Rp 38k</span>
+                </div>
+                <div class="p-8">
+                    <h3 class="text-xl font-bold text-[#2d4a22] mb-2">Vegan Tofu Crunch</h3>
+                    <p class="text-gray-500 text-sm mb-6">Tahu krispi, edamame, wortel serut, dan saus kacang pedas.</p>
+                    <button class="w-full py-3 rounded-xl border-2 border-[#5a7d4a] text-[#5a7d4a] font-bold group-hover:bg-[#5a7d4a] group-hover:text-white transition">Tambah ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section id="keunggulan" class="py-24 px-6 md:px-10 bg-[#e2f0d9]/20">
+    <div class="max-w-7xl mx-auto">
+        
+        <div class="text-center mb-16 max-w-2xl mx-auto relative z-10">
+            <span class="inline-block text-[#5a7d4a] font-bold tracking-widest text-xs uppercase bg-[#e2f0d9] px-3 py-1 rounded-full mb-3">Kenapa Memilih Kami</span>
+            <h2 class="text-4xl md:text-5xl font-serif-custom text-[#2d4a22] leading-tight mt-1 mb-5">
+                Kualitas Terbaik untuk Kesehatan Anda
+            </h2>
+            <div class="w-24 h-1 bg-red-400 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 relative z-10">
+            
+            <div class="group bg-white p-8 rounded-[2rem] shadow-xl hover:shadow-[#2d4a22]/10 transition-all duration-500 transform hover:-translate-y-2 border border-white hover:border-gray-100 flex flex-col items-center text-center">
+                <div class="mb-6 p-5 bg-[#e2f0d9] rounded-full group-hover:scale-110 transition-transform duration-300">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1066/1066861.png" alt="Petani Lokal" class="w-14 h-14 object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-[#2d4a22] mb-3 group-hover:text-red-500 transition-colors">Petani Lokal</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Kami mendukung komunitas petani lokal di Indonesia, memastikan bahan-bahan selalu segar dan berkualitas premium.
+                </p>
+                <div class="absolute bottom-0 left-0 w-full h-1.5 bg-red-400 rounded-b-[2rem] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+            </div>
+
+            <div class="group bg-white p-8 rounded-[2rem] shadow-xl hover:shadow-[#2d4a22]/10 transition-all duration-500 transform hover:-translate-y-2 border border-white hover:border-gray-100 flex flex-col items-center text-center">
+                <div class="mb-6 p-5 bg-[#e2f0d9] rounded-full group-hover:scale-110 transition-transform duration-300">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2873/2873493.png" alt="Eco-Friendly" class="w-14 h-14 object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-[#2d4a22] mb-3 group-hover:text-red-500 transition-colors">Eco-Friendly</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Kemasan kami ramah lingkungan & minim penggunaan plastik. Kami peduli pada kesehatan bumi seperti kesehatan Anda.
+                </p>
+                <div class="absolute bottom-0 left-0 w-full h-1.5 bg-red-400 rounded-b-[2rem] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+            </div>
+
+            <div class="group bg-white p-8 rounded-[2rem] shadow-xl hover:shadow-[#2d4a22]/10 transition-all duration-500 transform hover:-translate-y-2 border border-white hover:border-gray-100 flex flex-col items-center text-center">
+                <div class="mb-6 p-5 bg-[#e2f0d9] rounded-full group-hover:scale-110 transition-transform duration-300">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1033/1033068.png" alt="Chef Ahli" class="w-14 h-14 object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-[#2d4a22] mb-3 group-hover:text-red-500 transition-colors">Chef Ahli</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Setiap menu disusun oleh ahli gizi & chef profesional untuk memastikan cita rasa yang lezat namun tetap sehat.
+                </p>
+                <div class="absolute bottom-0 left-0 w-full h-1.5 bg-red-400 rounded-b-[2rem] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+            </div>
+
+            <div class="group bg-white p-8 rounded-[2rem] shadow-xl hover:shadow-[#2d4a22]/10 transition-all duration-500 transform hover:-translate-y-2 border border-white hover:border-gray-100 flex flex-col items-center text-center relative overflow-hidden">
+                <div class="mb-6 p-5 bg-[#e2f0d9] rounded-full group-hover:scale-110 transition-transform duration-300">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1049/1049187.png" alt="Pengiriman Cepat" class="w-14 h-14 object-contain">
+                </div>
+                <h3 class="text-xl font-bold text-[#2d4a22] mb-3 group-hover:text-red-500 transition-colors">Pengiriman Cepat</h3>
+                <p class="text-gray-500 text-sm leading-relaxed">
+                    Pesanan Anda dikirim dengan cepat dan sampai di tangan Anda dalam kondisi segar dan siap santap.
+                </p>
+                <div class="absolute bottom-0 left-0 w-full h-1.5 bg-red-400 rounded-b-[2rem] transform scale-x-0 group-hover:scale-x-100 transition-transform duration-500"></div>
+            </div>
+
+        </div>
+
+        <div class="absolute -bottom-10 right-0 w-40 h-40 bg-red-500/5 rounded-full filter blur-3xl opacity-60"></div>
+        <div class="absolute top-20 left-10 w-24 h-24 bg-[#5a7d4a]/10 rounded-full filter blur-xl opacity-40"></div>
+    </div>
+</section>
+<section id="catering" class="py-24 bg-[#2d4a22] relative overflow-hidden">
+    <div class="absolute -top-24 -left-24 w-96 h-96 bg-white/5 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-red-500/10 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-10 relative z-10">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+            <div class="max-w-xl">
+                <span class="text-red-400 font-bold tracking-widest text-xs uppercase">Eksklusif Untukmu</span>
+                <h2 class="text-4xl md:text-5xl font-serif-custom text-white mt-2">Langganan Catering</h2>
+                <p class="text-white/60 mt-4 leading-relaxed">
+                    Investasikan kesehatan Anda dengan paket makan siang organik yang diantar langsung ke depan pintu rumah atau kantor Anda.
+                </p>
+            </div>
+            <div class="hidden md:block">
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 p-4 rounded-2xl text-center">
+                    <p class="text-white text-sm">Telah dipercaya oleh</p>
+                    <p class="text-2xl font-bold text-red-400">1.200+ Member</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <div class="lg:col-span-1 group bg-white/5 backdrop-blur-sm border border-white/10 p-10 rounded-[2.5rem] hover:bg-white transition-all duration-500 hover:scale-[1.02] cursor-pointer relative overflow-hidden">
+                <div class="relative z-10">
+                    <div class="w-16 h-16 bg-[#e2f0d9] rounded-2xl flex items-center justify-center text-3xl mb-8 group-hover:bg-[#2d4a22] transition-colors">
+                        🗓️
+                    </div>
+                    <h3 class="text-2xl font-bold text-white group-hover:text-[#2d4a22] mb-2">Paket Mingguan</h3>
+                    <p class="text-white/50 group-hover:text-gray-500 mb-8">6 Hari (Senin - Sabtu). Cocok untuk kamu yang ingin memulai hidup sehat.</p>
+                    <div class="flex items-baseline gap-1 mb-8">
+                        <span class="text-3xl font-bold text-white group-hover:text-[#2d4a22]">IDR 250k</span>
+                        <span class="text-white/40 group-hover:text-gray-400 text-sm">/minggu</span>
+                    </div>
+                    <ul class="space-y-3 mb-10 text-sm text-white/70 group-hover:text-gray-600">
+                        <li class="flex items-center gap-2">✅ Free Ongkir</li>
+                        <li class="flex items-center gap-2">✅ Menu Berbeda Tiap Hari</li>
+                        <li class="flex items-center gap-2">✅ Konsultasi Gizi Gratis</li>
+                    </ul>
+                    <button class="w-full py-4 rounded-2xl bg-red-500 text-white font-bold hover:bg-red-600 shadow-lg shadow-red-500/20 transition-all">Pilih Paket</button>
+                </div>
+            </div>
+
+            <div class="lg:col-span-2 group bg-[#e2f0d9] p-10 rounded-[2.5rem] shadow-2xl flex flex-col md:flex-row gap-10 items-center hover:scale-[1.02] transition-all duration-500 relative overflow-hidden">
+                <div class="absolute top-6 right-6 bg-red-500 text-white px-4 py-1 rounded-full text-xs font-bold tracking-tighter">
+                    BEST SELLER
+                </div>
+
+                <div class="md:w-1/2">
+                    <div class="w-16 h-16 bg-[#2d4a22] rounded-2xl flex items-center justify-center text-3xl mb-8">
+                        👑
+                    </div>
+                    <h3 class="text-3xl font-bold text-[#2d4a22] mb-2">Paket Bulanan</h3>
+                    <p class="text-[#2d4a22]/70 mb-8 leading-relaxed text-sm">
+                        24 Hari penuh nutrisi. Pilihan terbaik untuk transformasi tubuh dan kesehatan jangka panjang dengan potongan harga maksimal.
+                    </p>
+                    <div class="flex items-baseline gap-2 mb-8">
+                        <span class="text-4xl font-bold text-[#2d4a22]">IDR 900k</span>
+                        <span class="text-red-500 font-bold line-through text-sm opacity-50">IDR 1.200k</span>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2 w-full bg-white/50 backdrop-blur p-8 rounded-3xl border border-white/40">
+                    <h4 class="font-bold text-[#2d4a22] mb-4">Benefit Eksklusif:</h4>
+                    <div class="grid grid-cols-1 gap-3 text-sm text-[#2d4a22]/80">
+                        <div class="flex items-center gap-3">✨ 24x Makan Siang</div>
+                        <div class="flex items-center gap-3">✨ 4x Jus Organik Gratis</div>
+                        <div class="flex items-center gap-3">✨ Cutlery Set Eksklusif</div>
+                        <div class="flex items-center gap-3">✨ Akses Komunitas Sehat</div>
+                    </div>
+                    <button class="w-full mt-8 py-4 rounded-2xl bg-[#2d4a22] text-white font-bold hover:bg-[#1a2e15] transition-all">Ambil Paket Bulanan</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section id="testimoni" class="py-24 bg-[#f0f7e9]/30 relative overflow-hidden">
+    <div class="absolute top-10 right-10 w-32 h-32 bg-red-400/10 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-10 left-10 w-40 h-40 bg-[#2d4a22]/5 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-6 relative z-10">
+        <div class="text-center mb-16">
+            <span class="text-red-500 font-bold tracking-widest text-xs uppercase bg-red-50 px-3 py-1 rounded-full">Kata Mereka</span>
+            <h2 class="text-4xl md:text-5xl font-serif-custom text-[#2d4a22] mt-4 italic">Cerita Pelanggan Jelu</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="group bg-white p-8 rounded-[2.5rem] shadow-xl shadow-[#2d4a22]/5 border border-white hover:bg-[#2d4a22] transition-all duration-500 relative cursor-default">
+                <div class="text-red-400 group-hover:text-red-300 text-4xl mb-4 font-serif transition-colors">“</div>
+                <p class="text-[#2d4a22]/80 group-hover:text-white/90 italic leading-relaxed mb-8 transition-colors">
+                    "Energi saya jauh lebih stabil saat kerja. Rasanya tidak seperti makanan diet, bumbunya meresap dan sangat lezat!"
+                </p>
+                <div class="flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150" 
+                         class="w-14 h-14 rounded-full object-cover border-2 border-[#e2f0d9] group-hover:border-white/20 transition-colors">
+                    <div>
+                        <h5 class="font-bold text-[#2d4a22] group-hover:text-white transition-colors">Sarah Clarissa</h5>
+                        <p class="text-xs text-gray-400 group-hover:text-white/50 font-medium transition-colors">Yoga Instructor</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group bg-white p-8 rounded-[2.5rem] shadow-xl shadow-[#2d4a22]/5 border border-white hover:bg-[#2d4a22] transition-all duration-500 relative cursor-default">
+                <div class="text-red-400 group-hover:text-red-300 text-4xl mb-4 font-serif transition-colors">“</div>
+                <p class="text-[#2d4a22]/80 group-hover:text-white/90 italic leading-relaxed mb-8 transition-colors">
+                    "Praktis banget buat saya yang sibuk meeting. Menu paket bulanannya variatif, jadi nggak pernah bosen tiap siang."
+                </p>
+                <div class="flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150" 
+                         class="w-14 h-14 rounded-full object-cover border-2 border-[#e2f0d9] group-hover:border-white/20 transition-colors">
+                    <div>
+                        <h5 class="font-bold text-[#2d4a22] group-hover:text-white transition-colors">Budi Santoso</h5>
+                        <p class="text-xs text-gray-400 group-hover:text-white/50 font-medium transition-colors">Creative Director</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="group bg-white p-8 rounded-[2.5rem] shadow-xl shadow-[#2d4a22]/5 border border-white hover:bg-[#2d4a22] transition-all duration-500 relative cursor-default">
+                <div class="text-red-400 group-hover:text-red-300 text-4xl mb-4 font-serif transition-colors">“</div>
+                <p class="text-[#2d4a22]/80 group-hover:text-white/90 italic leading-relaxed mb-8 transition-colors">
+                    "Awalnya ragu karena biasanya makanan sehat itu hambar, tapi Jelu beda. Salad dressing-nya juara banget!"
+                </p>
+                <div class="flex items-center gap-4">
+                    <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&q=80&w=150" 
+                         class="w-14 h-14 rounded-full object-cover border-2 border-[#e2f0d9] group-hover:border-white/20 transition-colors">
+                    <div>
+                        <h5 class="font-bold text-[#2d4a22] group-hover:text-white transition-colors">Anita Wijaya</h5>
+                        <p class="text-xs text-gray-400 group-hover:text-white/50 font-medium transition-colors">Content Creator</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="galeri" class="py-24 px-6 md:px-10 max-w-7xl mx-auto">
+    <div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+        <div>
+            <h2 class="text-4xl font-serif-custom text-[#2d4a22]">Galeri Kesegaran</h2>
+            <p class="text-gray-500 mt-2">Intip dapur dan kreasi menu harian kami.</p>
+        </div>
+        <button class="text-[#5a7d4a] font-bold border-b-2 border-[#5a7d4a] pb-1 hover:text-red-500 hover:border-red-500 transition-all">
+            Lihat Instagram Kami →
+        </button>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <div class="group relative h-64 md:h-80 overflow-hidden rounded-[2rem]">
+            <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?auto=format&fit=crop&q=80&w=400" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="text-white font-medium">🥗 Fresh Salad</span>
+            </div>
+        </div>
+        <div class="group relative h-64 md:h-80 overflow-hidden rounded-[2rem] md:mt-8">
+            <img src="pexels-fotios-photos-31126255.jpg" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="text-white font-medium">🥑 Avocado Toast</span>
+            </div>
+        </div>
+        <div class="group relative h-64 md:h-80 overflow-hidden rounded-[2rem]">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&q=80&w=400" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="text-white font-medium">🍕 Healthy Pizza</span>
+            </div>
+        </div>
+        <div class="group relative h-64 md:h-80 overflow-hidden rounded-[2rem] md:mt-8">
+            <img src="https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&q=80&w=400" 
+                 class="w-full h-full object-cover group-hover:scale-110 transition duration-700">
+            <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <span class="text-white font-medium">🍓 Berry Mix</span>
+            </div>
+        </div>
+    </div>
+</section>
+<footer class="bg-[#2d4a22] pt-24 pb-12 relative overflow-hidden">
+    <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-red-400 to-transparent opacity-30"></div>
+    <div class="absolute -bottom-20 -left-20 w-64 h-64 bg-white/5 rounded-full blur-3xl"></div>
+
+    <div class="max-w-7xl mx-auto px-6 md:px-10">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-20">
+            
+            <div class="md:col-span-4">
+                <div class="text-4xl font-bold text-white mb-6 group cursor-pointer">
+                    Jelu<span class="text-red-500 italic">.</span>
+                </div>
+                <p class="text-white/60 text-sm leading-relaxed mb-8 max-w-sm">
+                    Penyedia makanan sehat organik nomor satu yang fokus pada cita rasa dan kualitas bahan alami langsung dari petani lokal.
+                </p>
+                <div class="flex gap-2">
+                    <input type="email" placeholder="Email kamu" class="bg-white/10 border border-white/20 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-red-400 w-full">
+                    <button class="bg-red-500 text-white p-2 rounded-xl hover:bg-red-600 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                            <path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+
+            <div class="md:col-span-2">
+                <h5 class="text-white font-bold mb-8 relative inline-block">
+                    Navigasi
+                    <span class="absolute -bottom-2 left-0 w-8 h-1 bg-red-400 rounded-full"></span>
+                </h5>
+                <ul class="space-y-4 text-sm text-white/50">
+                    <li><a href="#" class="hover:text-red-400 transition-colors">Beranda</a></li>
+                    <li><a href="#" class="hover:text-red-400 transition-colors">Menu</a></li>
+                    <li><a href="#" class="hover:text-red-400 transition-colors">Tentang</a></li>
+                    <li><a href="#" class="hover:text-red-400 transition-colors">Kontak</a></li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-2">
+                <h5 class="text-white font-bold mb-8 relative inline-block">
+                    Bantuan
+                    <span class="absolute -bottom-2 left-0 w-8 h-1 bg-red-400 rounded-full"></span>
+                </h5>
+                <ul class="space-y-4 text-sm text-white/50">
+                    <li><a href="#" class="hover:text-red-400 transition-colors">FAQ</a></li>
+                    <li><a href="#" class="hover:text-red-400 transition-colors">Kebijakan Privasi</a></li>
+                    <li><a href="#" class="hover:text-red-400 transition-colors">Syarat & Ketentuan</a></li>
+                </ul>
+            </div>
+
+            <div class="md:col-span-4">
+                <h5 class="text-white font-bold mb-8 relative inline-block">
+                    Ikuti Kami
+                    <span class="absolute -bottom-2 left-0 w-8 h-1 bg-red-400 rounded-full"></span>
+                </h5>
+                <div class="flex gap-4 mb-8">
+                    <a href="#" class="w-12 h-12 bg-white/5 border border-white/10 rounded-2xl flex items-center justify-center text-white hover:bg-red-500 hover:border-red-500 transition-all transform hover:-translate-y-1">IG</a>
+                    <a href="#" class="w-12 h-12 bg-white/5 border border-white/10 rounded-2xl flex items-center justify-center text-white hover:bg-red-500 hover:border-red-500 transition-all transform hover:-translate-y-1">FB</a>
+                    <a href="#" class="w-12 h-12 bg-white/5 border border-white/10 rounded-2xl flex items-center justify-center text-white hover:bg-red-500 hover:border-red-500 transition-all transform hover:-translate-y-1">TW</a>
+                </div>
+                <p class="text-white/50 text-sm italic">
+                    "Sehat itu investasi, mulailah dari apa yang kamu makan."
+                </p>
+            </div>
+        </div>
+
+        <div class="border-t border-white/10 pt-10 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p class="text-white/30 text-xs tracking-widest uppercase">
+                &copy; 2026 Jelu Healthy Food. Semua Hak Dilindungi.
+            </p>
+            <div class="flex gap-6 text-white/30 text-xs">
+                <span>Dibuat dengan ❤️ di Indonesia</span>
+            </div>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
